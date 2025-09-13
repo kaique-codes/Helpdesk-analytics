@@ -1,0 +1,29 @@
+// Medidas DAX sugeridas (cole em Model > New Measure)
+
+Tempo Médio Resolução (h) =
+AVERAGEX(
+    FILTER(Chamados, Chamados[status] = "Fechado"),
+    DATEDIFF(Chamados[data_abertura], Chamados[data_fechamento], HOUR)
+)
+
+SLA Cumprido? =
+VAR horas = DATEDIFF(Chamados[data_abertura], Chamados[data_fechamento], HOUR)
+RETURN IF(Chamados[status] = "Fechado" && horas <= Chamados[sla_previsto], 1, 0)
+
+% SLA Cumprido =
+DIVIDE(
+    SUMX(FILTER(Chamados, Chamados[status] = "Fechado"), [SLA Cumprido?]),
+    COUNTROWS(FILTER(Chamados, Chamados[status] = "Fechado"))
+)
+
+Chamados Abertos = CALCULATE(COUNTROWS(Chamados), Chamados[status] = "Aberto")
+Chamados Fechados = CALCULATE(COUNTROWS(Chamados), Chamados[status] = "Fechado")
+
+// Para linha do tempo, crie uma tabela Calendario
+Calendario =
+ADDCOLUMNS(
+    CALENDAR(MIN(Chamados[data_abertura]), MAX(Chamados[data_abertura])),
+    "Ano", YEAR([Date]),
+    "Mes", MONTH([Date]),
+    "AnoMes", FORMAT([Date], "YYYY-MM")
+)

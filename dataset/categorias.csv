@@ -1,0 +1,11 @@
+id_categoria,nome_categoria,criticidade
+1,Rede,Alta
+2,Email,Média
+3,ERP,Crítica
+4,Hardware,Média
+5,Segurança,Alta
+6,Backup,Alta
+7,VPN,Média
+8,Impressoras,Baixa
+9,Banco de Dados,Alta
+10,Acesso,Baixa

@@ -1,0 +1,1200 @@
+id_interacao,id_chamado,id_tecnico,data_interacao,descricao
+1,1,8,2025-05-14 22:41:41,Chamado escalado para N2
+2,1,8,2025-05-16 20:41:41,Solicitada evidência de erro
+3,2,1,2025-04-04 17:41:41,Reinicialização de serviço aplicada
+4,2,1,2025-04-05 17:41:41,Ajuste de configuração realizado
+5,2,1,2025-04-06 06:41:41,Atualização aplicada e validada
+6,2,1,2025-04-06 14:41:41,Chamado escalado para N2
+7,2,1,2025-04-08 09:41:41,Atualização aplicada e validada
+8,3,1,2025-04-25 06:41:41,Ajuste de configuração realizado
+9,3,1,2025-04-26 21:41:41,Problema reproduzido em ambiente de teste
+10,3,1,2025-04-28 13:41:41,Problema reproduzido em ambiente de teste
+11,3,1,2025-04-30 03:41:41,Solicitada evidência de erro
+12,3,1,2025-05-01 02:41:41,Ajuste de configuração realizado
+13,4,5,2025-06-30 07:41:41,Reinicialização de serviço aplicada
+14,4,5,2025-07-02 03:41:41,Chamado escalado para N2
+15,4,5,2025-07-03 19:41:41,Solicitada evidência de erro
+16,4,5,2025-07-05 15:41:41,Reinicialização de serviço aplicada
+17,5,4,2025-03-27 00:41:41,Aguardando retorno do usuário
+18,5,4,2025-03-27 20:41:41,Solicitada evidência de erro
+19,5,4,2025-03-28 08:41:41,Ajuste de configuração realizado
+20,6,1,2025-08-09 00:41:41,Problema reproduzido em ambiente de teste
+21,6,1,2025-08-10 03:41:41,Reinicialização de serviço aplicada
+22,6,1,2025-08-11 16:41:41,Problema reproduzido em ambiente de teste
+23,6,1,2025-08-12 20:41:41,Reinicialização de serviço aplicada
+24,6,1,2025-08-14 04:41:41,Reinicialização de serviço aplicada
+25,6,1,2025-08-15 16:41:41,Reinicialização de serviço aplicada
+26,7,2,2025-08-12 03:41:41,Reinicialização de serviço aplicada
+27,7,2,2025-08-12 15:41:41,Ajuste de configuração realizado
+28,7,2,2025-08-13 20:41:41,Usuário reportou erro de acesso
+29,7,2,2025-08-14 19:41:41,Usuário reportou erro de acesso
+30,8,4,2025-08-08 01:41:41,Aguardando retorno do usuário
+31,8,4,2025-08-09 02:41:41,Atualização aplicada e validada
+32,8,4,2025-08-10 05:41:41,Atualização aplicada e validada
+33,8,4,2025-08-11 08:41:41,Atualização aplicada e validada
+34,9,10,2025-07-23 23:41:41,Solicitada evidência de erro
+35,9,10,2025-07-25 12:41:41,Usuário reportou erro de acesso
+36,9,10,2025-07-26 03:41:41,Chamado escalado para N2
+37,9,10,2025-07-26 06:41:41,Chamado escalado para N2
+38,10,4,2025-05-20 00:41:41,Chamado escalado para N2
+39,10,4,2025-05-20 11:41:41,Atualização aplicada e validada
+40,11,1,2025-07-09 16:41:41,Atualização aplicada e validada
+41,11,1,2025-07-11 04:41:41,Solicitada evidência de erro
+42,11,1,2025-07-12 17:41:41,Solicitada evidência de erro
+43,11,1,2025-07-13 11:41:41,Ajuste de configuração realizado
+44,11,1,2025-07-14 22:41:41,Usuário reportou erro de acesso
+45,12,6,2025-03-30 15:41:41,Aguardando retorno do usuário
+46,12,6,2025-03-31 19:41:41,Solicitada evidência de erro
+47,12,6,2025-04-02 19:41:41,Aguardando retorno do usuário
+48,12,6,2025-04-03 15:41:41,Usuário reportou erro de acesso
+49,12,6,2025-04-04 20:41:41,Chamado escalado para N2
+50,12,6,2025-04-05 19:41:41,Solicitada evidência de erro
+51,13,5,2025-08-16 01:41:41,Aguardando retorno do usuário
+52,13,5,2025-08-16 15:41:41,Ajuste de configuração realizado
+53,13,5,2025-08-18 13:41:41,Problema reproduzido em ambiente de teste
+54,13,5,2025-08-19 00:41:41,Reinicialização de serviço aplicada
+55,14,3,2025-05-18 22:41:41,Usuário reportou erro de acesso
+56,14,3,2025-05-20 11:41:41,Ajuste de configuração realizado
+57,15,4,2025-09-04 11:41:41,Reinicialização de serviço aplicada
+58,15,4,2025-09-05 08:41:41,Chamado escalado para N2
+59,15,4,2025-09-06 03:41:41,Chamado escalado para N2
+60,15,4,2025-09-07 12:41:41,Solicitada evidência de erro
+61,15,4,2025-09-07 21:41:41,Problema reproduzido em ambiente de teste
+62,16,7,2025-05-22 01:41:41,Reinicialização de serviço aplicada
+63,17,8,2025-07-31 22:41:41,Aguardando retorno do usuário
+64,17,8,2025-08-01 08:41:41,Ajuste de configuração realizado
+65,17,8,2025-08-02 00:41:41,Problema reproduzido em ambiente de teste
+66,17,8,2025-08-03 08:41:41,Reinicialização de serviço aplicada
+67,17,8,2025-08-04 21:41:41,Chamado escalado para N2
+68,17,8,2025-08-06 14:41:41,Problema reproduzido em ambiente de teste
+69,18,9,2025-03-22 17:41:41,Solicitada evidência de erro
+70,18,9,2025-03-24 10:41:41,Solicitada evidência de erro
+71,18,9,2025-03-25 12:41:41,Chamado escalado para N2
+72,18,9,2025-03-27 09:41:41,Ajuste de configuração realizado
+73,19,5,2025-06-14 15:41:41,Ajuste de configuração realizado
+74,19,5,2025-06-16 05:41:41,Usuário reportou erro de acesso
+75,19,5,2025-06-18 04:41:41,Solicitada evidência de erro
+76,19,5,2025-06-20 03:41:41,Atualização aplicada e validada
+77,20,6,2025-08-04 08:41:41,Ajuste de configuração realizado
+78,20,6,2025-08-04 13:41:41,Problema reproduzido em ambiente de teste
+79,20,6,2025-08-05 03:41:41,Problema reproduzido em ambiente de teste
+80,20,6,2025-08-05 17:41:41,Atualização aplicada e validada
+81,20,6,2025-08-06 11:41:41,Ajuste de configuração realizado
+82,20,6,2025-08-07 06:41:41,Ajuste de configuração realizado
+83,21,3,2025-06-26 20:41:41,Reinicialização de serviço aplicada
+84,21,3,2025-06-28 09:41:41,Atualização aplicada e validada
+85,21,3,2025-06-29 07:41:41,Usuário reportou erro de acesso
+86,21,3,2025-06-29 10:41:41,Solicitada evidência de erro
+87,21,3,2025-07-01 03:41:41,Atualização aplicada e validada
+88,22,5,2025-04-21 16:41:41,Reinicialização de serviço aplicada
+89,23,4,2025-07-08 18:41:41,Usuário reportou erro de acesso
+90,23,4,2025-07-09 22:41:41,Aguardando retorno do usuário
+91,23,4,2025-07-11 19:41:41,Reinicialização de serviço aplicada
+92,23,4,2025-07-13 13:41:41,Chamado escalado para N2
+93,24,6,2025-05-23 02:41:41,Solicitada evidência de erro
+94,24,6,2025-05-24 20:41:41,Ajuste de configuração realizado
+95,25,7,2025-09-01 21:41:41,Ajuste de configuração realizado
+96,25,7,2025-09-03 16:41:41,Reinicialização de serviço aplicada
+97,25,7,2025-09-03 20:41:41,Problema reproduzido em ambiente de teste
+98,26,3,2025-08-08 07:41:41,Aguardando retorno do usuário
+99,26,3,2025-08-09 11:41:41,Solicitada evidência de erro
+100,26,3,2025-08-11 09:41:41,Solicitada evidência de erro
+101,26,3,2025-08-11 10:41:41,Aguardando retorno do usuário
+102,26,3,2025-08-12 17:41:41,Solicitada evidência de erro
+103,26,3,2025-08-13 02:41:41,Aguardando retorno do usuário
+104,27,9,2025-04-12 09:41:41,Atualização aplicada e validada
+105,27,9,2025-04-12 10:41:41,Usuário reportou erro de acesso
+106,27,9,2025-04-14 07:41:41,Ajuste de configuração realizado
+107,27,9,2025-04-14 15:41:41,Problema reproduzido em ambiente de teste
+108,27,9,2025-04-16 12:41:41,Reinicialização de serviço aplicada
+109,28,1,2025-07-23 20:41:41,Aguardando retorno do usuário
+110,28,1,2025-07-24 21:41:41,Solicitada evidência de erro
+111,28,1,2025-07-26 20:41:41,Solicitada evidência de erro
+112,28,1,2025-07-27 03:41:41,Ajuste de configuração realizado
+113,29,7,2025-03-30 13:41:41,Reinicialização de serviço aplicada
+114,29,7,2025-03-31 14:41:41,Reinicialização de serviço aplicada
+115,29,7,2025-04-02 08:41:41,Reinicialização de serviço aplicada
+116,30,9,2025-06-01 03:41:41,Usuário reportou erro de acesso
+117,31,3,2025-05-02 07:41:41,Reinicialização de serviço aplicada
+118,31,3,2025-05-03 12:41:41,Ajuste de configuração realizado
+119,31,3,2025-05-05 11:41:41,Aguardando retorno do usuário
+120,31,3,2025-05-07 04:41:41,Reinicialização de serviço aplicada
+121,31,3,2025-05-08 07:41:41,Atualização aplicada e validada
+122,32,10,2025-08-04 17:41:41,Solicitada evidência de erro
+123,32,10,2025-08-05 02:41:41,Solicitada evidência de erro
+124,33,10,2025-08-28 11:41:41,Problema reproduzido em ambiente de teste
+125,33,10,2025-08-29 10:41:41,Problema reproduzido em ambiente de teste
+126,33,10,2025-08-30 07:41:41,Reinicialização de serviço aplicada
+127,33,10,2025-08-30 23:41:41,Chamado escalado para N2
+128,33,10,2025-09-01 17:41:41,Solicitada evidência de erro
+129,34,8,2025-04-26 05:41:41,Chamado escalado para N2
+130,34,8,2025-04-28 02:41:41,Usuário reportou erro de acesso
+131,35,4,2025-09-01 07:41:41,Aguardando retorno do usuário
+132,35,4,2025-09-02 17:41:41,Aguardando retorno do usuário
+133,35,4,2025-09-04 17:41:41,Problema reproduzido em ambiente de teste
+134,35,4,2025-09-05 12:41:41,Usuário reportou erro de acesso
+135,35,4,2025-09-06 04:41:41,Atualização aplicada e validada
+136,35,4,2025-09-07 05:41:41,Solicitada evidência de erro
+137,36,4,2025-07-13 00:41:41,Solicitada evidência de erro
+138,36,4,2025-07-14 10:41:41,Usuário reportou erro de acesso
+139,37,4,2025-09-07 10:41:41,Reinicialização de serviço aplicada
+140,37,4,2025-09-08 11:41:41,Problema reproduzido em ambiente de teste
+141,37,4,2025-09-09 11:41:41,Reinicialização de serviço aplicada
+142,38,2,2025-06-28 15:41:41,Usuário reportou erro de acesso
+143,38,2,2025-06-30 05:41:41,Solicitada evidência de erro
+144,38,2,2025-06-30 06:41:41,Chamado escalado para N2
+145,38,2,2025-06-30 20:41:41,Usuário reportou erro de acesso
+146,39,4,2025-04-13 16:41:41,Chamado escalado para N2
+147,40,10,2025-06-03 12:41:41,Problema reproduzido em ambiente de teste
+148,40,10,2025-06-04 16:41:41,Problema reproduzido em ambiente de teste
+149,40,10,2025-06-04 22:41:41,Reinicialização de serviço aplicada
+150,40,10,2025-06-05 16:41:41,Solicitada evidência de erro
+151,40,10,2025-06-06 12:41:41,Solicitada evidência de erro
+152,40,10,2025-06-07 21:41:41,Aguardando retorno do usuário
+153,41,8,2025-04-23 01:41:41,Ajuste de configuração realizado
+154,41,8,2025-04-24 03:41:41,Solicitada evidência de erro
+155,42,8,2025-08-21 07:41:41,Problema reproduzido em ambiente de teste
+156,42,8,2025-08-23 06:41:41,Aguardando retorno do usuário
+157,42,8,2025-08-23 10:41:41,Aguardando retorno do usuário
+158,43,5,2025-06-06 16:41:41,Solicitada evidência de erro
+159,44,7,2025-09-07 01:41:41,Usuário reportou erro de acesso
+160,44,7,2025-09-07 21:41:41,Reinicialização de serviço aplicada
+161,44,7,2025-09-08 05:41:41,Usuário reportou erro de acesso
+162,44,7,2025-09-10 03:41:41,Reinicialização de serviço aplicada
+163,45,9,2025-07-09 14:41:41,Reinicialização de serviço aplicada
+164,45,9,2025-07-10 22:41:41,Ajuste de configuração realizado
+165,45,9,2025-07-12 08:41:41,Chamado escalado para N2
+166,45,9,2025-07-12 19:41:41,Ajuste de configuração realizado
+167,45,9,2025-07-13 04:41:41,Chamado escalado para N2
+168,45,9,2025-07-15 03:41:41,Solicitada evidência de erro
+169,46,1,2025-08-07 11:41:41,Problema reproduzido em ambiente de teste
+170,47,9,2025-07-31 02:41:41,Solicitada evidência de erro
+171,47,9,2025-07-31 19:41:41,Solicitada evidência de erro
+172,47,9,2025-08-02 03:41:41,Atualização aplicada e validada
+173,48,8,2025-03-20 13:41:41,Usuário reportou erro de acesso
+174,48,8,2025-03-21 21:41:41,Reinicialização de serviço aplicada
+175,48,8,2025-03-22 21:41:41,Reinicialização de serviço aplicada
+176,48,8,2025-03-23 14:41:41,Solicitada evidência de erro
+177,48,8,2025-03-25 03:41:41,Solicitada evidência de erro
+178,49,3,2025-08-20 15:41:41,Usuário reportou erro de acesso
+179,49,3,2025-08-20 18:41:41,Usuário reportou erro de acesso
+180,50,2,2025-08-23 16:41:41,Atualização aplicada e validada
+181,50,2,2025-08-24 16:41:41,Problema reproduzido em ambiente de teste
+182,51,7,2025-06-03 22:41:41,Usuário reportou erro de acesso
+183,51,7,2025-06-05 10:41:41,Problema reproduzido em ambiente de teste
+184,52,5,2025-06-28 08:41:41,Aguardando retorno do usuário
+185,52,5,2025-06-29 11:41:41,Ajuste de configuração realizado
+186,53,1,2025-06-09 15:41:41,Ajuste de configuração realizado
+187,53,1,2025-06-09 23:41:41,Usuário reportou erro de acesso
+188,53,1,2025-06-10 11:41:41,Aguardando retorno do usuário
+189,54,4,2025-05-02 10:41:41,Problema reproduzido em ambiente de teste
+190,54,4,2025-05-02 15:41:41,Atualização aplicada e validada
+191,54,4,2025-05-03 10:41:41,Chamado escalado para N2
+192,54,4,2025-05-04 07:41:41,Solicitada evidência de erro
+193,54,4,2025-05-05 19:41:41,Atualização aplicada e validada
+194,55,10,2025-05-07 14:41:41,Aguardando retorno do usuário
+195,56,3,2025-05-31 21:41:41,Chamado escalado para N2
+196,56,3,2025-06-02 21:41:41,Aguardando retorno do usuário
+197,56,3,2025-06-04 03:41:41,Ajuste de configuração realizado
+198,57,7,2025-05-02 16:41:41,Aguardando retorno do usuário
+199,57,7,2025-05-04 15:41:41,Aguardando retorno do usuário
+200,57,7,2025-05-05 01:41:41,Usuário reportou erro de acesso
+201,57,7,2025-05-06 04:41:41,Usuário reportou erro de acesso
+202,57,7,2025-05-06 19:41:41,Ajuste de configuração realizado
+203,58,2,2025-08-05 04:41:41,Usuário reportou erro de acesso
+204,58,2,2025-08-06 02:41:41,Usuário reportou erro de acesso
+205,58,2,2025-08-07 21:41:41,Problema reproduzido em ambiente de teste
+206,58,2,2025-08-09 21:41:41,Chamado escalado para N2
+207,58,2,2025-08-10 04:41:41,Aguardando retorno do usuário
+208,58,2,2025-08-11 14:41:41,Aguardando retorno do usuário
+209,59,9,2025-08-25 20:41:41,Usuário reportou erro de acesso
+210,59,9,2025-08-26 06:41:41,Chamado escalado para N2
+211,59,9,2025-08-26 12:41:41,Usuário reportou erro de acesso
+212,59,9,2025-08-27 03:41:41,Problema reproduzido em ambiente de teste
+213,60,7,2025-06-13 17:41:41,Atualização aplicada e validada
+214,60,7,2025-06-15 17:41:41,Solicitada evidência de erro
+215,60,7,2025-06-17 07:41:41,Solicitada evidência de erro
+216,60,7,2025-06-18 16:41:41,Reinicialização de serviço aplicada
+217,60,7,2025-06-20 09:41:41,Problema reproduzido em ambiente de teste
+218,60,7,2025-06-20 14:41:41,Usuário reportou erro de acesso
+219,61,3,2025-07-25 12:41:41,Reinicialização de serviço aplicada
+220,61,3,2025-07-26 04:41:41,Chamado escalado para N2
+221,61,3,2025-07-26 21:41:41,Ajuste de configuração realizado
+222,61,3,2025-07-27 23:41:41,Ajuste de configuração realizado
+223,62,7,2025-08-11 16:41:41,Chamado escalado para N2
+224,62,7,2025-08-12 07:41:41,Solicitada evidência de erro
+225,62,7,2025-08-12 20:41:41,Reinicialização de serviço aplicada
+226,63,5,2025-07-05 17:41:41,Reinicialização de serviço aplicada
+227,63,5,2025-07-06 00:41:41,Reinicialização de serviço aplicada
+228,63,5,2025-07-07 05:41:41,Atualização aplicada e validada
+229,63,5,2025-07-08 02:41:41,Problema reproduzido em ambiente de teste
+230,63,5,2025-07-08 10:41:41,Ajuste de configuração realizado
+231,64,8,2025-06-04 14:41:41,Chamado escalado para N2
+232,64,8,2025-06-05 20:41:41,Chamado escalado para N2
+233,65,5,2025-08-11 17:41:41,Reinicialização de serviço aplicada
+234,66,9,2025-05-13 10:41:41,Usuário reportou erro de acesso
+235,66,9,2025-05-14 00:41:41,Ajuste de configuração realizado
+236,66,9,2025-05-14 10:41:41,Solicitada evidência de erro
+237,66,9,2025-05-16 08:41:41,Aguardando retorno do usuário
+238,66,9,2025-05-17 07:41:41,Problema reproduzido em ambiente de teste
+239,66,9,2025-05-18 16:41:41,Usuário reportou erro de acesso
+240,67,2,2025-05-27 06:41:41,Chamado escalado para N2
+241,67,2,2025-05-27 18:41:41,Usuário reportou erro de acesso
+242,67,2,2025-05-28 20:41:41,Atualização aplicada e validada
+243,67,2,2025-05-30 08:41:41,Aguardando retorno do usuário
+244,67,2,2025-05-30 15:41:41,Atualização aplicada e validada
+245,67,2,2025-05-30 22:41:41,Reinicialização de serviço aplicada
+246,68,6,2025-07-11 16:41:41,Usuário reportou erro de acesso
+247,69,6,2025-06-10 23:41:41,Aguardando retorno do usuário
+248,69,6,2025-06-12 01:41:41,Ajuste de configuração realizado
+249,70,6,2025-04-13 08:41:41,Solicitada evidência de erro
+250,70,6,2025-04-14 22:41:41,Chamado escalado para N2
+251,70,6,2025-04-15 03:41:41,Usuário reportou erro de acesso
+252,70,6,2025-04-15 08:41:41,Aguardando retorno do usuário
+253,70,6,2025-04-17 02:41:41,Atualização aplicada e validada
+254,70,6,2025-04-17 11:41:41,Solicitada evidência de erro
+255,71,9,2025-08-11 19:41:41,Usuário reportou erro de acesso
+256,71,9,2025-08-13 01:41:41,Usuário reportou erro de acesso
+257,71,9,2025-08-13 12:41:41,Problema reproduzido em ambiente de teste
+258,72,9,2025-04-14 13:41:41,Atualização aplicada e validada
+259,72,9,2025-04-14 15:41:41,Problema reproduzido em ambiente de teste
+260,72,9,2025-04-16 11:41:41,Problema reproduzido em ambiente de teste
+261,72,9,2025-04-16 23:41:41,Ajuste de configuração realizado
+262,72,9,2025-04-17 13:41:41,Reinicialização de serviço aplicada
+263,72,9,2025-04-18 07:41:41,Chamado escalado para N2
+264,73,8,2025-04-07 17:41:41,Usuário reportou erro de acesso
+265,73,8,2025-04-09 09:41:41,Aguardando retorno do usuário
+266,73,8,2025-04-11 03:41:41,Chamado escalado para N2
+267,73,8,2025-04-12 11:41:41,Problema reproduzido em ambiente de teste
+268,74,3,2025-03-26 18:41:41,Usuário reportou erro de acesso
+269,74,3,2025-03-27 00:41:41,Chamado escalado para N2
+270,74,3,2025-03-28 01:41:41,Reinicialização de serviço aplicada
+271,74,3,2025-03-29 04:41:41,Aguardando retorno do usuário
+272,74,3,2025-03-30 22:41:41,Aguardando retorno do usuário
+273,75,7,2025-07-16 19:41:41,Usuário reportou erro de acesso
+274,75,7,2025-07-17 20:41:41,Ajuste de configuração realizado
+275,75,7,2025-07-19 03:41:41,Atualização aplicada e validada
+276,75,7,2025-07-20 02:41:41,Ajuste de configuração realizado
+277,75,7,2025-07-21 03:41:41,Chamado escalado para N2
+278,75,7,2025-07-21 15:41:41,Usuário reportou erro de acesso
+279,76,4,2025-04-13 06:41:41,Aguardando retorno do usuário
+280,76,4,2025-04-13 08:41:41,Chamado escalado para N2
+281,76,4,2025-04-13 12:41:41,Atualização aplicada e validada
+282,77,7,2025-07-06 13:41:41,Aguardando retorno do usuário
+283,77,7,2025-07-07 00:41:41,Solicitada evidência de erro
+284,77,7,2025-07-07 16:41:41,Aguardando retorno do usuário
+285,77,7,2025-07-08 10:41:41,Usuário reportou erro de acesso
+286,77,7,2025-07-09 01:41:41,Problema reproduzido em ambiente de teste
+287,78,1,2025-08-15 20:41:41,Reinicialização de serviço aplicada
+288,78,1,2025-08-16 12:41:41,Ajuste de configuração realizado
+289,78,1,2025-08-18 12:41:41,Ajuste de configuração realizado
+290,79,2,2025-04-21 12:41:41,Ajuste de configuração realizado
+291,79,2,2025-04-23 01:41:41,Reinicialização de serviço aplicada
+292,79,2,2025-04-24 14:41:41,Aguardando retorno do usuário
+293,79,2,2025-04-25 22:41:41,Chamado escalado para N2
+294,79,2,2025-04-26 10:41:41,Atualização aplicada e validada
+295,80,8,2025-09-04 22:41:41,Usuário reportou erro de acesso
+296,81,8,2025-04-01 08:41:41,Aguardando retorno do usuário
+297,81,8,2025-04-01 10:41:41,Atualização aplicada e validada
+298,82,4,2025-06-29 06:41:41,Aguardando retorno do usuário
+299,83,2,2025-03-28 07:41:41,Reinicialização de serviço aplicada
+300,83,2,2025-03-29 04:41:41,Usuário reportou erro de acesso
+301,84,8,2025-04-13 00:41:41,Reinicialização de serviço aplicada
+302,85,8,2025-07-03 18:41:41,Ajuste de configuração realizado
+303,86,1,2025-04-05 10:41:41,Problema reproduzido em ambiente de teste
+304,87,10,2025-03-22 16:41:41,Ajuste de configuração realizado
+305,87,10,2025-03-23 12:41:41,Ajuste de configuração realizado
+306,87,10,2025-03-23 21:41:41,Reinicialização de serviço aplicada
+307,87,10,2025-03-25 20:41:41,Problema reproduzido em ambiente de teste
+308,87,10,2025-03-27 13:41:41,Atualização aplicada e validada
+309,88,7,2025-08-22 11:41:41,Reinicialização de serviço aplicada
+310,88,7,2025-08-24 09:41:41,Ajuste de configuração realizado
+311,88,7,2025-08-25 00:41:41,Reinicialização de serviço aplicada
+312,88,7,2025-08-26 01:41:41,Chamado escalado para N2
+313,88,7,2025-08-28 00:41:41,Chamado escalado para N2
+314,88,7,2025-08-28 09:41:41,Reinicialização de serviço aplicada
+315,89,6,2025-08-30 09:41:41,Problema reproduzido em ambiente de teste
+316,89,6,2025-08-31 22:41:41,Usuário reportou erro de acesso
+317,89,6,2025-09-01 10:41:41,Ajuste de configuração realizado
+318,89,6,2025-09-03 02:41:41,Aguardando retorno do usuário
+319,89,6,2025-09-04 19:41:41,Solicitada evidência de erro
+320,89,6,2025-09-06 03:41:41,Reinicialização de serviço aplicada
+321,90,5,2025-08-30 13:41:41,Solicitada evidência de erro
+322,90,5,2025-08-31 05:41:41,Ajuste de configuração realizado
+323,90,5,2025-09-01 02:41:41,Reinicialização de serviço aplicada
+324,91,6,2025-04-10 19:41:41,Ajuste de configuração realizado
+325,91,6,2025-04-12 00:41:41,Usuário reportou erro de acesso
+326,91,6,2025-04-12 17:41:41,Aguardando retorno do usuário
+327,91,6,2025-04-13 09:41:41,Solicitada evidência de erro
+328,91,6,2025-04-14 08:41:41,Chamado escalado para N2
+329,91,6,2025-04-14 15:41:41,Usuário reportou erro de acesso
+330,92,1,2025-04-30 16:41:41,Atualização aplicada e validada
+331,93,4,2025-05-20 18:41:41,Reinicialização de serviço aplicada
+332,93,4,2025-05-21 21:41:41,Atualização aplicada e validada
+333,93,4,2025-05-22 22:41:41,Ajuste de configuração realizado
+334,93,4,2025-05-24 09:41:41,Problema reproduzido em ambiente de teste
+335,93,4,2025-05-24 16:41:41,Atualização aplicada e validada
+336,93,4,2025-05-26 05:41:41,Aguardando retorno do usuário
+337,94,2,2025-03-20 22:41:41,Solicitada evidência de erro
+338,94,2,2025-03-21 01:41:41,Chamado escalado para N2
+339,95,9,2025-03-16 12:41:41,Chamado escalado para N2
+340,96,8,2025-04-11 22:41:41,Ajuste de configuração realizado
+341,97,9,2025-09-09 12:41:41,Reinicialização de serviço aplicada
+342,97,9,2025-09-11 11:41:41,Solicitada evidência de erro
+343,98,8,2025-07-31 15:41:41,Ajuste de configuração realizado
+344,98,8,2025-08-02 06:41:41,Atualização aplicada e validada
+345,98,8,2025-08-04 04:41:41,Usuário reportou erro de acesso
+346,98,8,2025-08-05 08:41:41,Reinicialização de serviço aplicada
+347,98,8,2025-08-06 23:41:41,Problema reproduzido em ambiente de teste
+348,99,2,2025-05-21 17:41:41,Solicitada evidência de erro
+349,99,2,2025-05-22 15:41:41,Aguardando retorno do usuário
+350,100,10,2025-08-08 20:41:41,Chamado escalado para N2
+351,100,10,2025-08-10 15:41:41,Chamado escalado para N2
+352,101,6,2025-06-06 07:41:41,Solicitada evidência de erro
+353,101,6,2025-06-06 11:41:41,Problema reproduzido em ambiente de teste
+354,101,6,2025-06-08 00:41:41,Atualização aplicada e validada
+355,102,4,2025-09-06 14:41:41,Ajuste de configuração realizado
+356,102,4,2025-09-06 15:41:41,Problema reproduzido em ambiente de teste
+357,103,1,2025-06-02 09:41:41,Atualização aplicada e validada
+358,104,8,2025-03-21 16:41:41,Usuário reportou erro de acesso
+359,104,8,2025-03-22 06:41:41,Reinicialização de serviço aplicada
+360,105,2,2025-07-25 09:41:41,Solicitada evidência de erro
+361,105,2,2025-07-26 16:41:41,Solicitada evidência de erro
+362,105,2,2025-07-27 12:41:41,Problema reproduzido em ambiente de teste
+363,105,2,2025-07-28 19:41:41,Atualização aplicada e validada
+364,105,2,2025-07-30 14:41:41,Chamado escalado para N2
+365,105,2,2025-07-30 20:41:41,Problema reproduzido em ambiente de teste
+366,106,2,2025-07-11 11:41:41,Problema reproduzido em ambiente de teste
+367,106,2,2025-07-12 11:41:41,Reinicialização de serviço aplicada
+368,107,9,2025-06-17 15:41:41,Chamado escalado para N2
+369,107,9,2025-06-18 20:41:41,Atualização aplicada e validada
+370,107,9,2025-06-19 13:41:41,Aguardando retorno do usuário
+371,107,9,2025-06-20 07:41:41,Usuário reportou erro de acesso
+372,108,10,2025-03-31 07:41:41,Solicitada evidência de erro
+373,108,10,2025-03-31 13:41:41,Ajuste de configuração realizado
+374,109,7,2025-04-07 20:41:41,Aguardando retorno do usuário
+375,109,7,2025-04-09 08:41:41,Usuário reportou erro de acesso
+376,109,7,2025-04-10 09:41:41,Problema reproduzido em ambiente de teste
+377,109,7,2025-04-11 20:41:41,Atualização aplicada e validada
+378,109,7,2025-04-13 09:41:41,Aguardando retorno do usuário
+379,110,1,2025-03-24 08:41:41,Solicitada evidência de erro
+380,110,1,2025-03-25 10:41:41,Usuário reportou erro de acesso
+381,110,1,2025-03-26 19:41:41,Reinicialização de serviço aplicada
+382,110,1,2025-03-27 03:41:41,Atualização aplicada e validada
+383,111,3,2025-05-14 02:41:41,Aguardando retorno do usuário
+384,111,3,2025-05-14 15:41:41,Reinicialização de serviço aplicada
+385,112,10,2025-09-03 14:41:41,Solicitada evidência de erro
+386,113,1,2025-07-10 15:41:41,Aguardando retorno do usuário
+387,113,1,2025-07-12 08:41:41,Reinicialização de serviço aplicada
+388,113,1,2025-07-13 23:41:41,Chamado escalado para N2
+389,113,1,2025-07-14 20:41:41,Solicitada evidência de erro
+390,113,1,2025-07-15 02:41:41,Problema reproduzido em ambiente de teste
+391,113,1,2025-07-16 14:41:41,Problema reproduzido em ambiente de teste
+392,114,10,2025-05-28 14:41:41,Chamado escalado para N2
+393,114,10,2025-05-30 00:41:41,Atualização aplicada e validada
+394,114,10,2025-05-30 01:41:41,Problema reproduzido em ambiente de teste
+395,114,10,2025-05-30 09:41:41,Problema reproduzido em ambiente de teste
+396,114,10,2025-05-30 19:41:41,Reinicialização de serviço aplicada
+397,115,7,2025-07-14 22:41:41,Solicitada evidência de erro
+398,115,7,2025-07-15 05:41:41,Solicitada evidência de erro
+399,115,7,2025-07-16 00:41:41,Ajuste de configuração realizado
+400,115,7,2025-07-17 03:41:41,Chamado escalado para N2
+401,115,7,2025-07-18 04:41:41,Atualização aplicada e validada
+402,116,1,2025-08-29 04:41:41,Atualização aplicada e validada
+403,116,1,2025-08-29 07:41:41,Reinicialização de serviço aplicada
+404,116,1,2025-08-30 01:41:41,Problema reproduzido em ambiente de teste
+405,116,1,2025-08-30 11:41:41,Problema reproduzido em ambiente de teste
+406,116,1,2025-08-30 14:41:41,Problema reproduzido em ambiente de teste
+407,117,10,2025-07-19 08:41:41,Aguardando retorno do usuário
+408,117,10,2025-07-19 12:41:41,Atualização aplicada e validada
+409,117,10,2025-07-20 06:41:41,Ajuste de configuração realizado
+410,118,4,2025-08-22 08:41:41,Chamado escalado para N2
+411,119,2,2025-08-20 11:41:41,Atualização aplicada e validada
+412,119,2,2025-08-22 08:41:41,Solicitada evidência de erro
+413,119,2,2025-08-22 23:41:41,Reinicialização de serviço aplicada
+414,120,5,2025-06-05 13:41:41,Atualização aplicada e validada
+415,120,5,2025-06-06 10:41:41,Chamado escalado para N2
+416,120,5,2025-06-08 09:41:41,Problema reproduzido em ambiente de teste
+417,121,9,2025-07-20 05:41:41,Solicitada evidência de erro
+418,121,9,2025-07-20 18:41:41,Atualização aplicada e validada
+419,121,9,2025-07-21 08:41:41,Problema reproduzido em ambiente de teste
+420,121,9,2025-07-23 08:41:41,Atualização aplicada e validada
+421,121,9,2025-07-24 18:41:41,Ajuste de configuração realizado
+422,122,5,2025-06-07 17:41:41,Reinicialização de serviço aplicada
+423,123,7,2025-08-02 08:41:41,Problema reproduzido em ambiente de teste
+424,124,2,2025-07-07 22:41:41,Usuário reportou erro de acesso
+425,124,2,2025-07-08 10:41:41,Aguardando retorno do usuário
+426,125,2,2025-08-31 14:41:41,Aguardando retorno do usuário
+427,125,2,2025-08-31 17:41:41,Atualização aplicada e validada
+428,126,4,2025-08-25 08:41:41,Aguardando retorno do usuário
+429,127,7,2025-04-11 09:41:41,Atualização aplicada e validada
+430,127,7,2025-04-12 18:41:41,Problema reproduzido em ambiente de teste
+431,127,7,2025-04-14 11:41:41,Solicitada evidência de erro
+432,128,2,2025-05-11 17:41:41,Aguardando retorno do usuário
+433,128,2,2025-05-12 17:41:41,Atualização aplicada e validada
+434,128,2,2025-05-14 08:41:41,Atualização aplicada e validada
+435,128,2,2025-05-14 20:41:41,Atualização aplicada e validada
+436,128,2,2025-05-16 10:41:41,Ajuste de configuração realizado
+437,128,2,2025-05-17 09:41:41,Reinicialização de serviço aplicada
+438,129,7,2025-08-11 09:41:41,Solicitada evidência de erro
+439,129,7,2025-08-12 04:41:41,Usuário reportou erro de acesso
+440,129,7,2025-08-13 05:41:41,Usuário reportou erro de acesso
+441,130,5,2025-03-22 01:41:41,Aguardando retorno do usuário
+442,130,5,2025-03-22 16:41:41,Aguardando retorno do usuário
+443,131,2,2025-09-04 02:41:41,Chamado escalado para N2
+444,131,2,2025-09-05 20:41:41,Problema reproduzido em ambiente de teste
+445,131,2,2025-09-07 05:41:41,Usuário reportou erro de acesso
+446,131,2,2025-09-09 01:41:41,Usuário reportou erro de acesso
+447,131,2,2025-09-10 08:41:41,Reinicialização de serviço aplicada
+448,131,2,2025-09-12 02:41:41,Reinicialização de serviço aplicada
+449,132,4,2025-04-12 15:41:41,Aguardando retorno do usuário
+450,132,4,2025-04-13 08:41:41,Chamado escalado para N2
+451,132,4,2025-04-15 06:41:41,Chamado escalado para N2
+452,132,4,2025-04-16 10:41:41,Problema reproduzido em ambiente de teste
+453,132,4,2025-04-17 09:41:41,Atualização aplicada e validada
+454,133,1,2025-03-25 02:41:41,Atualização aplicada e validada
+455,133,1,2025-03-25 22:41:41,Problema reproduzido em ambiente de teste
+456,133,1,2025-03-27 12:41:41,Solicitada evidência de erro
+457,134,2,2025-08-01 19:41:41,Ajuste de configuração realizado
+458,135,1,2025-05-23 03:41:41,Chamado escalado para N2
+459,135,1,2025-05-23 23:41:41,Solicitada evidência de erro
+460,135,1,2025-05-25 06:41:41,Solicitada evidência de erro
+461,135,1,2025-05-26 04:41:41,Chamado escalado para N2
+462,135,1,2025-05-27 21:41:41,Ajuste de configuração realizado
+463,136,3,2025-03-16 05:41:41,Chamado escalado para N2
+464,136,3,2025-03-16 18:41:41,Reinicialização de serviço aplicada
+465,136,3,2025-03-18 04:41:41,Aguardando retorno do usuário
+466,137,3,2025-05-19 22:41:41,Problema reproduzido em ambiente de teste
+467,138,8,2025-07-05 09:41:41,Reinicialização de serviço aplicada
+468,138,8,2025-07-07 08:41:41,Usuário reportou erro de acesso
+469,138,8,2025-07-09 02:41:41,Atualização aplicada e validada
+470,138,8,2025-07-09 21:41:41,Chamado escalado para N2
+471,138,8,2025-07-11 00:41:41,Problema reproduzido em ambiente de teste
+472,138,8,2025-07-12 01:41:41,Usuário reportou erro de acesso
+473,139,10,2025-03-25 15:41:41,Aguardando retorno do usuário
+474,139,10,2025-03-26 13:41:41,Aguardando retorno do usuário
+475,139,10,2025-03-28 09:41:41,Atualização aplicada e validada
+476,139,10,2025-03-30 04:41:41,Ajuste de configuração realizado
+477,139,10,2025-03-31 13:41:41,Chamado escalado para N2
+478,140,8,2025-06-24 08:41:41,Reinicialização de serviço aplicada
+479,140,8,2025-06-25 03:41:41,Solicitada evidência de erro
+480,141,2,2025-04-01 21:41:41,Chamado escalado para N2
+481,141,2,2025-04-03 20:41:41,Reinicialização de serviço aplicada
+482,141,2,2025-04-05 16:41:41,Ajuste de configuração realizado
+483,141,2,2025-04-07 10:41:41,Solicitada evidência de erro
+484,142,10,2025-07-31 11:41:41,Aguardando retorno do usuário
+485,142,10,2025-08-02 11:41:41,Chamado escalado para N2
+486,143,2,2025-08-27 15:41:41,Ajuste de configuração realizado
+487,143,2,2025-08-28 08:41:41,Chamado escalado para N2
+488,143,2,2025-08-29 14:41:41,Solicitada evidência de erro
+489,143,2,2025-08-30 21:41:41,Usuário reportou erro de acesso
+490,144,4,2025-06-27 02:41:41,Solicitada evidência de erro
+491,144,4,2025-06-28 09:41:41,Aguardando retorno do usuário
+492,144,4,2025-06-29 18:41:41,Solicitada evidência de erro
+493,144,4,2025-07-01 14:41:41,Problema reproduzido em ambiente de teste
+494,144,4,2025-07-03 00:41:41,Chamado escalado para N2
+495,144,4,2025-07-04 03:41:41,Usuário reportou erro de acesso
+496,145,6,2025-06-29 21:41:41,Aguardando retorno do usuário
+497,145,6,2025-06-30 19:41:41,Problema reproduzido em ambiente de teste
+498,146,2,2025-04-05 14:41:41,Reinicialização de serviço aplicada
+499,146,2,2025-04-06 11:41:41,Reinicialização de serviço aplicada
+500,146,2,2025-04-06 17:41:41,Atualização aplicada e validada
+501,146,2,2025-04-07 15:41:41,Reinicialização de serviço aplicada
+502,146,2,2025-04-08 12:41:41,Usuário reportou erro de acesso
+503,147,3,2025-08-02 12:41:41,Chamado escalado para N2
+504,148,1,2025-05-25 03:41:41,Reinicialização de serviço aplicada
+505,148,1,2025-05-26 11:41:41,Solicitada evidência de erro
+506,149,3,2025-08-29 06:41:41,Problema reproduzido em ambiente de teste
+507,149,3,2025-08-30 23:41:41,Problema reproduzido em ambiente de teste
+508,150,6,2025-04-11 15:41:41,Atualização aplicada e validada
+509,150,6,2025-04-12 16:41:41,Usuário reportou erro de acesso
+510,150,6,2025-04-12 19:41:41,Aguardando retorno do usuário
+511,150,6,2025-04-14 18:41:41,Ajuste de configuração realizado
+512,151,10,2025-09-01 14:41:41,Aguardando retorno do usuário
+513,152,1,2025-04-29 07:41:41,Usuário reportou erro de acesso
+514,153,1,2025-04-29 08:41:41,Aguardando retorno do usuário
+515,153,1,2025-04-29 23:41:41,Ajuste de configuração realizado
+516,153,1,2025-04-30 19:41:41,Reinicialização de serviço aplicada
+517,153,1,2025-05-01 02:41:41,Problema reproduzido em ambiente de teste
+518,153,1,2025-05-02 11:41:41,Chamado escalado para N2
+519,153,1,2025-05-02 22:41:41,Solicitada evidência de erro
+520,154,2,2025-07-26 06:41:41,Chamado escalado para N2
+521,155,5,2025-06-05 15:41:41,Ajuste de configuração realizado
+522,155,5,2025-06-06 19:41:41,Reinicialização de serviço aplicada
+523,155,5,2025-06-07 17:41:41,Atualização aplicada e validada
+524,155,5,2025-06-08 16:41:41,Aguardando retorno do usuário
+525,156,5,2025-07-04 19:41:41,Usuário reportou erro de acesso
+526,156,5,2025-07-05 10:41:41,Aguardando retorno do usuário
+527,157,2,2025-06-08 22:41:41,Aguardando retorno do usuário
+528,157,2,2025-06-10 21:41:41,Usuário reportou erro de acesso
+529,157,2,2025-06-12 11:41:41,Reinicialização de serviço aplicada
+530,157,2,2025-06-12 19:41:41,Ajuste de configuração realizado
+531,157,2,2025-06-14 17:41:41,Usuário reportou erro de acesso
+532,157,2,2025-06-15 18:41:41,Chamado escalado para N2
+533,158,1,2025-05-09 05:41:41,Usuário reportou erro de acesso
+534,158,1,2025-05-10 20:41:41,Usuário reportou erro de acesso
+535,158,1,2025-05-12 15:41:41,Solicitada evidência de erro
+536,158,1,2025-05-14 09:41:41,Usuário reportou erro de acesso
+537,158,1,2025-05-14 13:41:41,Solicitada evidência de erro
+538,159,4,2025-04-17 16:41:41,Problema reproduzido em ambiente de teste
+539,159,4,2025-04-18 00:41:41,Chamado escalado para N2
+540,159,4,2025-04-19 07:41:41,Reinicialização de serviço aplicada
+541,159,4,2025-04-19 21:41:41,Usuário reportou erro de acesso
+542,160,3,2025-04-15 16:41:41,Solicitada evidência de erro
+543,160,3,2025-04-17 11:41:41,Chamado escalado para N2
+544,160,3,2025-04-19 03:41:41,Reinicialização de serviço aplicada
+545,161,2,2025-06-21 14:41:41,Solicitada evidência de erro
+546,161,2,2025-06-22 09:41:41,Solicitada evidência de erro
+547,161,2,2025-06-22 16:41:41,Atualização aplicada e validada
+548,161,2,2025-06-23 05:41:41,Aguardando retorno do usuário
+549,162,10,2025-07-01 02:41:41,Aguardando retorno do usuário
+550,162,10,2025-07-02 01:41:41,Problema reproduzido em ambiente de teste
+551,162,10,2025-07-02 20:41:41,Reinicialização de serviço aplicada
+552,163,10,2025-07-09 00:41:41,Atualização aplicada e validada
+553,164,7,2025-06-01 09:41:41,Atualização aplicada e validada
+554,164,7,2025-06-02 07:41:41,Aguardando retorno do usuário
+555,165,4,2025-06-09 13:41:41,Solicitada evidência de erro
+556,166,3,2025-05-17 23:41:41,Atualização aplicada e validada
+557,167,3,2025-08-19 20:41:41,Solicitada evidência de erro
+558,167,3,2025-08-21 19:41:41,Solicitada evidência de erro
+559,168,10,2025-06-04 11:41:41,Aguardando retorno do usuário
+560,168,10,2025-06-05 17:41:41,Chamado escalado para N2
+561,168,10,2025-06-06 10:41:41,Atualização aplicada e validada
+562,169,5,2025-05-21 23:41:41,Reinicialização de serviço aplicada
+563,170,5,2025-04-01 12:41:41,Ajuste de configuração realizado
+564,171,8,2025-08-08 12:41:41,Problema reproduzido em ambiente de teste
+565,171,8,2025-08-10 12:41:41,Solicitada evidência de erro
+566,171,8,2025-08-10 19:41:41,Usuário reportou erro de acesso
+567,171,8,2025-08-10 20:41:41,Reinicialização de serviço aplicada
+568,171,8,2025-08-12 15:41:41,Reinicialização de serviço aplicada
+569,171,8,2025-08-13 13:41:41,Ajuste de configuração realizado
+570,172,6,2025-08-15 06:41:41,Chamado escalado para N2
+571,172,6,2025-08-17 05:41:41,Solicitada evidência de erro
+572,172,6,2025-08-18 05:41:41,Ajuste de configuração realizado
+573,172,6,2025-08-18 17:41:41,Solicitada evidência de erro
+574,173,2,2025-07-20 19:41:41,Atualização aplicada e validada
+575,173,2,2025-07-21 13:41:41,Problema reproduzido em ambiente de teste
+576,173,2,2025-07-23 10:41:41,Atualização aplicada e validada
+577,173,2,2025-07-24 13:41:41,Reinicialização de serviço aplicada
+578,174,9,2025-07-24 01:41:41,Usuário reportou erro de acesso
+579,175,7,2025-06-07 00:41:41,Problema reproduzido em ambiente de teste
+580,175,7,2025-06-08 14:41:41,Atualização aplicada e validada
+581,176,2,2025-08-03 13:41:41,Atualização aplicada e validada
+582,176,2,2025-08-04 01:41:41,Problema reproduzido em ambiente de teste
+583,176,2,2025-08-05 00:41:41,Usuário reportou erro de acesso
+584,176,2,2025-08-06 20:41:41,Reinicialização de serviço aplicada
+585,176,2,2025-08-08 03:41:41,Atualização aplicada e validada
+586,177,3,2025-06-06 11:41:41,Atualização aplicada e validada
+587,178,7,2025-04-14 21:41:41,Chamado escalado para N2
+588,179,6,2025-04-14 14:41:41,Usuário reportou erro de acesso
+589,179,6,2025-04-16 12:41:41,Aguardando retorno do usuário
+590,179,6,2025-04-18 07:41:41,Ajuste de configuração realizado
+591,179,6,2025-04-19 17:41:41,Solicitada evidência de erro
+592,179,6,2025-04-20 21:41:41,Aguardando retorno do usuário
+593,179,6,2025-04-22 04:41:41,Ajuste de configuração realizado
+594,180,2,2025-08-26 13:41:41,Problema reproduzido em ambiente de teste
+595,180,2,2025-08-26 23:41:41,Usuário reportou erro de acesso
+596,180,2,2025-08-27 00:41:41,Reinicialização de serviço aplicada
+597,180,2,2025-08-28 09:41:41,Atualização aplicada e validada
+598,180,2,2025-08-29 17:41:41,Reinicialização de serviço aplicada
+599,180,2,2025-08-29 22:41:41,Atualização aplicada e validada
+600,181,3,2025-05-06 04:41:41,Ajuste de configuração realizado
+601,181,3,2025-05-06 22:41:41,Usuário reportou erro de acesso
+602,181,3,2025-05-08 07:41:41,Aguardando retorno do usuário
+603,182,3,2025-04-02 05:41:41,Problema reproduzido em ambiente de teste
+604,182,3,2025-04-03 07:41:41,Aguardando retorno do usuário
+605,182,3,2025-04-03 13:41:41,Atualização aplicada e validada
+606,182,3,2025-04-04 18:41:41,Atualização aplicada e validada
+607,182,3,2025-04-05 00:41:41,Atualização aplicada e validada
+608,183,9,2025-03-22 14:41:41,Solicitada evidência de erro
+609,183,9,2025-03-23 22:41:41,Usuário reportou erro de acesso
+610,183,9,2025-03-24 05:41:41,Problema reproduzido em ambiente de teste
+611,183,9,2025-03-25 08:41:41,Usuário reportou erro de acesso
+612,184,10,2025-04-25 02:41:41,Usuário reportou erro de acesso
+613,184,10,2025-04-25 08:41:41,Chamado escalado para N2
+614,184,10,2025-04-26 17:41:41,Aguardando retorno do usuário
+615,184,10,2025-04-28 11:41:41,Atualização aplicada e validada
+616,184,10,2025-04-29 09:41:41,Ajuste de configuração realizado
+617,185,8,2025-08-16 02:41:41,Atualização aplicada e validada
+618,186,4,2025-06-16 05:41:41,Atualização aplicada e validada
+619,186,4,2025-06-18 03:41:41,Ajuste de configuração realizado
+620,186,4,2025-06-20 01:41:41,Atualização aplicada e validada
+621,187,9,2025-07-25 20:41:41,Aguardando retorno do usuário
+622,188,1,2025-08-24 12:41:41,Ajuste de configuração realizado
+623,189,5,2025-04-03 04:41:41,Ajuste de configuração realizado
+624,189,5,2025-04-05 01:41:41,Solicitada evidência de erro
+625,189,5,2025-04-05 04:41:41,Reinicialização de serviço aplicada
+626,189,5,2025-04-06 12:41:41,Reinicialização de serviço aplicada
+627,189,5,2025-04-08 10:41:41,Problema reproduzido em ambiente de teste
+628,189,5,2025-04-08 17:41:41,Chamado escalado para N2
+629,190,8,2025-06-09 20:41:41,Aguardando retorno do usuário
+630,190,8,2025-06-10 04:41:41,Problema reproduzido em ambiente de teste
+631,190,8,2025-06-10 18:41:41,Atualização aplicada e validada
+632,190,8,2025-06-11 07:41:41,Ajuste de configuração realizado
+633,190,8,2025-06-11 14:41:41,Problema reproduzido em ambiente de teste
+634,191,7,2025-04-03 05:41:41,Solicitada evidência de erro
+635,192,3,2025-04-17 13:41:41,Reinicialização de serviço aplicada
+636,192,3,2025-04-18 21:41:41,Usuário reportou erro de acesso
+637,192,3,2025-04-20 07:41:41,Usuário reportou erro de acesso
+638,192,3,2025-04-21 19:41:41,Problema reproduzido em ambiente de teste
+639,193,8,2025-08-17 14:41:41,Reinicialização de serviço aplicada
+640,193,8,2025-08-19 11:41:41,Reinicialização de serviço aplicada
+641,193,8,2025-08-21 10:41:41,Reinicialização de serviço aplicada
+642,193,8,2025-08-21 17:41:41,Problema reproduzido em ambiente de teste
+643,193,8,2025-08-23 12:41:41,Ajuste de configuração realizado
+644,194,9,2025-08-15 16:41:41,Problema reproduzido em ambiente de teste
+645,194,9,2025-08-17 07:41:41,Aguardando retorno do usuário
+646,194,9,2025-08-18 01:41:41,Problema reproduzido em ambiente de teste
+647,194,9,2025-08-18 23:41:41,Chamado escalado para N2
+648,194,9,2025-08-20 04:41:41,Reinicialização de serviço aplicada
+649,195,10,2025-07-08 11:41:41,Chamado escalado para N2
+650,195,10,2025-07-10 08:41:41,Ajuste de configuração realizado
+651,196,10,2025-05-14 09:41:41,Aguardando retorno do usuário
+652,196,10,2025-05-14 22:41:41,Aguardando retorno do usuário
+653,196,10,2025-05-16 14:41:41,Chamado escalado para N2
+654,196,10,2025-05-18 10:41:41,Ajuste de configuração realizado
+655,196,10,2025-05-20 06:41:41,Reinicialização de serviço aplicada
+656,196,10,2025-05-22 04:41:41,Reinicialização de serviço aplicada
+657,197,10,2025-06-27 20:41:41,Ajuste de configuração realizado
+658,197,10,2025-06-29 18:41:41,Solicitada evidência de erro
+659,197,10,2025-06-30 17:41:41,Atualização aplicada e validada
+660,197,10,2025-07-02 07:41:41,Problema reproduzido em ambiente de teste
+661,197,10,2025-07-04 03:41:41,Chamado escalado para N2
+662,198,9,2025-07-29 16:41:41,Solicitada evidência de erro
+663,198,9,2025-07-29 18:41:41,Problema reproduzido em ambiente de teste
+664,198,9,2025-07-30 04:41:41,Usuário reportou erro de acesso
+665,198,9,2025-07-31 23:41:41,Usuário reportou erro de acesso
+666,199,6,2025-05-16 01:41:41,Reinicialização de serviço aplicada
+667,199,6,2025-05-16 20:41:41,Chamado escalado para N2
+668,200,10,2025-06-05 13:41:41,Chamado escalado para N2
+669,200,10,2025-06-06 03:41:41,Usuário reportou erro de acesso
+670,201,8,2025-08-21 14:41:41,Solicitada evidência de erro
+671,201,8,2025-08-23 06:41:41,Aguardando retorno do usuário
+672,201,8,2025-08-25 06:41:41,Problema reproduzido em ambiente de teste
+673,202,1,2025-05-27 19:41:41,Chamado escalado para N2
+674,202,1,2025-05-29 16:41:41,Usuário reportou erro de acesso
+675,203,5,2025-07-22 14:41:41,Problema reproduzido em ambiente de teste
+676,203,5,2025-07-24 10:41:41,Ajuste de configuração realizado
+677,203,5,2025-07-25 22:41:41,Usuário reportou erro de acesso
+678,203,5,2025-07-25 23:41:41,Chamado escalado para N2
+679,204,6,2025-03-26 09:41:41,Atualização aplicada e validada
+680,204,6,2025-03-27 00:41:41,Ajuste de configuração realizado
+681,205,7,2025-07-04 00:41:41,Aguardando retorno do usuário
+682,205,7,2025-07-05 23:41:41,Aguardando retorno do usuário
+683,205,7,2025-07-06 18:41:41,Atualização aplicada e validada
+684,205,7,2025-07-07 06:41:41,Solicitada evidência de erro
+685,205,7,2025-07-07 18:41:41,Reinicialização de serviço aplicada
+686,206,6,2025-07-23 20:41:41,Solicitada evidência de erro
+687,206,6,2025-07-24 21:41:41,Usuário reportou erro de acesso
+688,206,6,2025-07-26 01:41:41,Chamado escalado para N2
+689,206,6,2025-07-27 13:41:41,Chamado escalado para N2
+690,206,6,2025-07-27 22:41:41,Reinicialização de serviço aplicada
+691,206,6,2025-07-29 12:41:41,Chamado escalado para N2
+692,207,9,2025-05-27 10:41:41,Atualização aplicada e validada
+693,208,8,2025-08-13 23:41:41,Usuário reportou erro de acesso
+694,208,8,2025-08-14 09:41:41,Ajuste de configuração realizado
+695,208,8,2025-08-16 00:41:41,Usuário reportou erro de acesso
+696,208,8,2025-08-17 17:41:41,Chamado escalado para N2
+697,208,8,2025-08-19 01:41:41,Ajuste de configuração realizado
+698,208,8,2025-08-19 06:41:41,Ajuste de configuração realizado
+699,209,6,2025-08-17 04:41:41,Reinicialização de serviço aplicada
+700,209,6,2025-08-18 14:41:41,Solicitada evidência de erro
+701,209,6,2025-08-19 23:41:41,Reinicialização de serviço aplicada
+702,209,6,2025-08-21 02:41:41,Problema reproduzido em ambiente de teste
+703,209,6,2025-08-21 08:41:41,Ajuste de configuração realizado
+704,210,6,2025-07-22 07:41:41,Ajuste de configuração realizado
+705,210,6,2025-07-23 05:41:41,Ajuste de configuração realizado
+706,211,8,2025-03-20 23:41:41,Atualização aplicada e validada
+707,211,8,2025-03-22 11:41:41,Usuário reportou erro de acesso
+708,211,8,2025-03-22 19:41:41,Ajuste de configuração realizado
+709,212,1,2025-08-14 01:41:41,Aguardando retorno do usuário
+710,212,1,2025-08-14 04:41:41,Ajuste de configuração realizado
+711,212,1,2025-08-15 05:41:41,Solicitada evidência de erro
+712,212,1,2025-08-16 06:41:41,Chamado escalado para N2
+713,213,10,2025-04-18 14:41:41,Chamado escalado para N2
+714,213,10,2025-04-18 16:41:41,Ajuste de configuração realizado
+715,213,10,2025-04-20 01:41:41,Atualização aplicada e validada
+716,213,10,2025-04-21 09:41:41,Usuário reportou erro de acesso
+717,213,10,2025-04-22 04:41:41,Aguardando retorno do usuário
+718,214,2,2025-03-19 18:41:41,Solicitada evidência de erro
+719,214,2,2025-03-20 01:41:41,Reinicialização de serviço aplicada
+720,214,2,2025-03-21 12:41:41,Usuário reportou erro de acesso
+721,215,5,2025-05-17 19:41:41,Aguardando retorno do usuário
+722,215,5,2025-05-19 14:41:41,Aguardando retorno do usuário
+723,215,5,2025-05-21 10:41:41,Problema reproduzido em ambiente de teste
+724,215,5,2025-05-21 17:41:41,Aguardando retorno do usuário
+725,215,5,2025-05-23 04:41:41,Problema reproduzido em ambiente de teste
+726,215,5,2025-05-24 22:41:41,Solicitada evidência de erro
+727,216,2,2025-04-17 04:41:41,Reinicialização de serviço aplicada
+728,216,2,2025-04-17 06:41:41,Atualização aplicada e validada
+729,216,2,2025-04-19 04:41:41,Ajuste de configuração realizado
+730,216,2,2025-04-19 07:41:41,Solicitada evidência de erro
+731,216,2,2025-04-19 12:41:41,Usuário reportou erro de acesso
+732,216,2,2025-04-20 00:41:41,Chamado escalado para N2
+733,217,6,2025-03-28 20:41:41,Aguardando retorno do usuário
+734,217,6,2025-03-29 13:41:41,Problema reproduzido em ambiente de teste
+735,217,6,2025-03-30 14:41:41,Atualização aplicada e validada
+736,217,6,2025-04-01 07:41:41,Problema reproduzido em ambiente de teste
+737,217,6,2025-04-02 11:41:41,Ajuste de configuração realizado
+738,218,6,2025-07-21 11:41:41,Solicitada evidência de erro
+739,219,8,2025-03-18 13:41:41,Solicitada evidência de erro
+740,219,8,2025-03-20 13:41:41,Usuário reportou erro de acesso
+741,219,8,2025-03-22 10:41:41,Solicitada evidência de erro
+742,219,8,2025-03-23 09:41:41,Solicitada evidência de erro
+743,219,8,2025-03-24 04:41:41,Chamado escalado para N2
+744,220,3,2025-08-15 14:41:41,Chamado escalado para N2
+745,220,3,2025-08-16 19:41:41,Problema reproduzido em ambiente de teste
+746,220,3,2025-08-17 21:41:41,Usuário reportou erro de acesso
+747,220,3,2025-08-19 04:41:41,Reinicialização de serviço aplicada
+748,220,3,2025-08-20 15:41:41,Aguardando retorno do usuário
+749,221,9,2025-06-27 13:41:41,Problema reproduzido em ambiente de teste
+750,221,9,2025-06-29 00:41:41,Chamado escalado para N2
+751,222,8,2025-07-10 03:41:41,Chamado escalado para N2
+752,222,8,2025-07-11 23:41:41,Ajuste de configuração realizado
+753,222,8,2025-07-12 00:41:41,Reinicialização de serviço aplicada
+754,222,8,2025-07-12 08:41:41,Usuário reportou erro de acesso
+755,222,8,2025-07-12 09:41:41,Problema reproduzido em ambiente de teste
+756,222,8,2025-07-13 20:41:41,Solicitada evidência de erro
+757,223,10,2025-04-27 23:41:41,Ajuste de configuração realizado
+758,223,10,2025-04-28 13:41:41,Problema reproduzido em ambiente de teste
+759,223,10,2025-04-30 07:41:41,Reinicialização de serviço aplicada
+760,224,3,2025-04-23 00:41:41,Aguardando retorno do usuário
+761,224,3,2025-04-24 16:41:41,Chamado escalado para N2
+762,225,2,2025-05-15 18:41:41,Reinicialização de serviço aplicada
+763,225,2,2025-05-17 13:41:41,Usuário reportou erro de acesso
+764,226,9,2025-08-24 15:41:41,Solicitada evidência de erro
+765,226,9,2025-08-25 10:41:41,Solicitada evidência de erro
+766,226,9,2025-08-26 03:41:41,Solicitada evidência de erro
+767,226,9,2025-08-26 16:41:41,Atualização aplicada e validada
+768,226,9,2025-08-27 14:41:41,Ajuste de configuração realizado
+769,227,6,2025-08-05 02:41:41,Aguardando retorno do usuário
+770,227,6,2025-08-05 09:41:41,Chamado escalado para N2
+771,228,5,2025-08-25 15:41:41,Aguardando retorno do usuário
+772,228,5,2025-08-26 12:41:41,Atualização aplicada e validada
+773,228,5,2025-08-27 17:41:41,Ajuste de configuração realizado
+774,228,5,2025-08-29 09:41:41,Chamado escalado para N2
+775,228,5,2025-08-31 06:41:41,Reinicialização de serviço aplicada
+776,229,8,2025-08-21 04:41:41,Ajuste de configuração realizado
+777,229,8,2025-08-22 01:41:41,Problema reproduzido em ambiente de teste
+778,229,8,2025-08-22 12:41:41,Usuário reportou erro de acesso
+779,229,8,2025-08-23 09:41:41,Aguardando retorno do usuário
+780,229,8,2025-08-24 00:41:41,Problema reproduzido em ambiente de teste
+781,230,5,2025-07-07 08:41:41,Reinicialização de serviço aplicada
+782,230,5,2025-07-09 04:41:41,Ajuste de configuração realizado
+783,230,5,2025-07-10 11:41:41,Atualização aplicada e validada
+784,231,8,2025-05-04 11:41:41,Chamado escalado para N2
+785,231,8,2025-05-05 19:41:41,Solicitada evidência de erro
+786,231,8,2025-05-06 07:41:41,Solicitada evidência de erro
+787,231,8,2025-05-07 01:41:41,Reinicialização de serviço aplicada
+788,232,6,2025-06-22 22:41:41,Chamado escalado para N2
+789,232,6,2025-06-24 21:41:41,Solicitada evidência de erro
+790,232,6,2025-06-26 20:41:41,Solicitada evidência de erro
+791,232,6,2025-06-26 22:41:41,Usuário reportou erro de acesso
+792,232,6,2025-06-28 12:41:41,Problema reproduzido em ambiente de teste
+793,233,8,2025-05-14 23:41:41,Usuário reportou erro de acesso
+794,233,8,2025-05-16 11:41:41,Chamado escalado para N2
+795,233,8,2025-05-17 22:41:41,Atualização aplicada e validada
+796,233,8,2025-05-19 16:41:41,Reinicialização de serviço aplicada
+797,233,8,2025-05-20 16:41:41,Problema reproduzido em ambiente de teste
+798,234,7,2025-05-15 23:41:41,Chamado escalado para N2
+799,234,7,2025-05-16 08:41:41,Atualização aplicada e validada
+800,235,8,2025-07-22 23:41:41,Solicitada evidência de erro
+801,235,8,2025-07-24 01:41:41,Ajuste de configuração realizado
+802,235,8,2025-07-25 10:41:41,Usuário reportou erro de acesso
+803,235,8,2025-07-27 05:41:41,Aguardando retorno do usuário
+804,235,8,2025-07-28 21:41:41,Reinicialização de serviço aplicada
+805,236,7,2025-07-19 23:41:41,Atualização aplicada e validada
+806,236,7,2025-07-20 10:41:41,Reinicialização de serviço aplicada
+807,236,7,2025-07-21 23:41:41,Reinicialização de serviço aplicada
+808,236,7,2025-07-23 23:41:41,Atualização aplicada e validada
+809,236,7,2025-07-24 22:41:41,Usuário reportou erro de acesso
+810,237,1,2025-05-24 22:41:41,Aguardando retorno do usuário
+811,237,1,2025-05-25 03:41:41,Chamado escalado para N2
+812,238,1,2025-04-09 04:41:41,Usuário reportou erro de acesso
+813,238,1,2025-04-10 23:41:41,Aguardando retorno do usuário
+814,238,1,2025-04-12 09:41:41,Ajuste de configuração realizado
+815,239,6,2025-03-24 20:41:41,Atualização aplicada e validada
+816,239,6,2025-03-24 23:41:41,Usuário reportou erro de acesso
+817,239,6,2025-03-26 17:41:41,Ajuste de configuração realizado
+818,239,6,2025-03-27 00:41:41,Chamado escalado para N2
+819,240,7,2025-07-20 07:41:41,Reinicialização de serviço aplicada
+820,240,7,2025-07-21 08:41:41,Problema reproduzido em ambiente de teste
+821,240,7,2025-07-22 08:41:41,Solicitada evidência de erro
+822,240,7,2025-07-23 18:41:41,Chamado escalado para N2
+823,240,7,2025-07-24 19:41:41,Aguardando retorno do usuário
+824,240,7,2025-07-26 05:41:41,Problema reproduzido em ambiente de teste
+825,241,2,2025-04-14 07:41:41,Atualização aplicada e validada
+826,241,2,2025-04-15 14:41:41,Usuário reportou erro de acesso
+827,241,2,2025-04-16 23:41:41,Reinicialização de serviço aplicada
+828,242,4,2025-08-14 02:41:41,Aguardando retorno do usuário
+829,242,4,2025-08-14 07:41:41,Chamado escalado para N2
+830,242,4,2025-08-14 21:41:41,Reinicialização de serviço aplicada
+831,242,4,2025-08-15 09:41:41,Reinicialização de serviço aplicada
+832,243,6,2025-07-13 06:41:41,Solicitada evidência de erro
+833,243,6,2025-07-15 01:41:41,Aguardando retorno do usuário
+834,243,6,2025-07-16 04:41:41,Ajuste de configuração realizado
+835,244,6,2025-04-22 21:41:41,Atualização aplicada e validada
+836,244,6,2025-04-24 17:41:41,Atualização aplicada e validada
+837,244,6,2025-04-26 00:41:41,Aguardando retorno do usuário
+838,244,6,2025-04-27 14:41:41,Reinicialização de serviço aplicada
+839,244,6,2025-04-29 08:41:41,Problema reproduzido em ambiente de teste
+840,244,6,2025-04-29 10:41:41,Aguardando retorno do usuário
+841,245,9,2025-07-16 01:41:41,Reinicialização de serviço aplicada
+842,246,7,2025-08-10 04:41:41,Usuário reportou erro de acesso
+843,246,7,2025-08-11 17:41:41,Reinicialização de serviço aplicada
+844,247,8,2025-05-19 04:41:41,Chamado escalado para N2
+845,248,10,2025-07-13 19:41:41,Problema reproduzido em ambiente de teste
+846,248,10,2025-07-15 10:41:41,Usuário reportou erro de acesso
+847,249,4,2025-03-22 15:41:41,Chamado escalado para N2
+848,249,4,2025-03-22 21:41:41,Aguardando retorno do usuário
+849,249,4,2025-03-24 02:41:41,Atualização aplicada e validada
+850,249,4,2025-03-25 09:41:41,Reinicialização de serviço aplicada
+851,249,4,2025-03-26 00:41:41,Problema reproduzido em ambiente de teste
+852,249,4,2025-03-27 15:41:41,Reinicialização de serviço aplicada
+853,250,6,2025-06-27 21:41:41,Chamado escalado para N2
+854,250,6,2025-06-28 08:41:41,Ajuste de configuração realizado
+855,250,6,2025-06-29 14:41:41,Solicitada evidência de erro
+856,250,6,2025-06-30 05:41:41,Problema reproduzido em ambiente de teste
+857,250,6,2025-07-01 06:41:41,Reinicialização de serviço aplicada
+858,251,8,2025-03-27 11:41:41,Aguardando retorno do usuário
+859,252,7,2025-06-01 18:41:41,Problema reproduzido em ambiente de teste
+860,252,7,2025-06-02 04:41:41,Solicitada evidência de erro
+861,252,7,2025-06-02 16:41:41,Atualização aplicada e validada
+862,252,7,2025-06-04 08:41:41,Usuário reportou erro de acesso
+863,252,7,2025-06-05 19:41:41,Solicitada evidência de erro
+864,253,10,2025-07-14 17:41:41,Reinicialização de serviço aplicada
+865,254,5,2025-05-25 21:41:41,Usuário reportou erro de acesso
+866,254,5,2025-05-27 17:41:41,Problema reproduzido em ambiente de teste
+867,254,5,2025-05-29 03:41:41,Problema reproduzido em ambiente de teste
+868,254,5,2025-05-30 03:41:41,Usuário reportou erro de acesso
+869,254,5,2025-06-01 00:41:41,Problema reproduzido em ambiente de teste
+870,255,9,2025-05-22 18:41:41,Problema reproduzido em ambiente de teste
+871,255,9,2025-05-23 17:41:41,Solicitada evidência de erro
+872,256,3,2025-05-25 16:41:41,Chamado escalado para N2
+873,256,3,2025-05-26 23:41:41,Aguardando retorno do usuário
+874,256,3,2025-05-27 05:41:41,Chamado escalado para N2
+875,256,3,2025-05-28 20:41:41,Problema reproduzido em ambiente de teste
+876,257,4,2025-05-03 04:41:41,Usuário reportou erro de acesso
+877,257,4,2025-05-05 02:41:41,Usuário reportou erro de acesso
+878,257,4,2025-05-06 15:41:41,Solicitada evidência de erro
+879,258,4,2025-05-13 08:41:41,Problema reproduzido em ambiente de teste
+880,258,4,2025-05-15 02:41:41,Aguardando retorno do usuário
+881,258,4,2025-05-16 23:41:41,Ajuste de configuração realizado
+882,258,4,2025-05-18 02:41:41,Ajuste de configuração realizado
+883,258,4,2025-05-18 09:41:41,Reinicialização de serviço aplicada
+884,259,7,2025-06-06 08:41:41,Chamado escalado para N2
+885,259,7,2025-06-07 01:41:41,Problema reproduzido em ambiente de teste
+886,259,7,2025-06-08 14:41:41,Ajuste de configuração realizado
+887,259,7,2025-06-10 06:41:41,Chamado escalado para N2
+888,260,7,2025-08-27 16:41:41,Aguardando retorno do usuário
+889,260,7,2025-08-28 19:41:41,Atualização aplicada e validada
+890,260,7,2025-08-29 07:41:41,Ajuste de configuração realizado
+891,260,7,2025-08-30 19:41:41,Atualização aplicada e validada
+892,260,7,2025-08-31 12:41:41,Chamado escalado para N2
+893,260,7,2025-09-02 01:41:41,Ajuste de configuração realizado
+894,261,5,2025-08-25 09:41:41,Reinicialização de serviço aplicada
+895,261,5,2025-08-27 04:41:41,Solicitada evidência de erro
+896,261,5,2025-08-29 04:41:41,Aguardando retorno do usuário
+897,261,5,2025-08-30 09:41:41,Reinicialização de serviço aplicada
+898,261,5,2025-08-30 16:41:41,Aguardando retorno do usuário
+899,261,5,2025-09-01 01:41:41,Problema reproduzido em ambiente de teste
+900,262,9,2025-03-22 21:41:41,Usuário reportou erro de acesso
+901,262,9,2025-03-23 08:41:41,Problema reproduzido em ambiente de teste
+902,262,9,2025-03-25 01:41:41,Usuário reportou erro de acesso
+903,263,8,2025-04-28 21:41:41,Atualização aplicada e validada
+904,264,2,2025-06-06 15:41:41,Solicitada evidência de erro
+905,264,2,2025-06-06 20:41:41,Chamado escalado para N2
+906,264,2,2025-06-07 11:41:41,Ajuste de configuração realizado
+907,264,2,2025-06-07 17:41:41,Usuário reportou erro de acesso
+908,264,2,2025-06-09 16:41:41,Problema reproduzido em ambiente de teste
+909,265,9,2025-07-11 03:41:41,Chamado escalado para N2
+910,265,9,2025-07-13 01:41:41,Usuário reportou erro de acesso
+911,265,9,2025-07-13 13:41:41,Atualização aplicada e validada
+912,265,9,2025-07-14 18:41:41,Usuário reportou erro de acesso
+913,266,5,2025-04-30 02:41:41,Chamado escalado para N2
+914,266,5,2025-04-30 15:41:41,Usuário reportou erro de acesso
+915,267,3,2025-08-17 02:41:41,Aguardando retorno do usuário
+916,267,3,2025-08-18 18:41:41,Reinicialização de serviço aplicada
+917,267,3,2025-08-20 14:41:41,Usuário reportou erro de acesso
+918,267,3,2025-08-21 14:41:41,Aguardando retorno do usuário
+919,267,3,2025-08-23 08:41:41,Usuário reportou erro de acesso
+920,268,2,2025-04-28 15:41:41,Chamado escalado para N2
+921,268,2,2025-04-29 17:41:41,Ajuste de configuração realizado
+922,269,6,2025-05-29 18:41:41,Problema reproduzido em ambiente de teste
+923,269,6,2025-05-31 08:41:41,Aguardando retorno do usuário
+924,269,6,2025-06-01 18:41:41,Usuário reportou erro de acesso
+925,269,6,2025-06-03 18:41:41,Solicitada evidência de erro
+926,269,6,2025-06-04 00:41:41,Chamado escalado para N2
+927,269,6,2025-06-05 23:41:41,Ajuste de configuração realizado
+928,270,4,2025-03-28 11:41:41,Aguardando retorno do usuário
+929,270,4,2025-03-30 02:41:41,Aguardando retorno do usuário
+930,270,4,2025-03-31 08:41:41,Problema reproduzido em ambiente de teste
+931,271,5,2025-09-04 09:41:41,Chamado escalado para N2
+932,271,5,2025-09-04 21:41:41,Problema reproduzido em ambiente de teste
+933,271,5,2025-09-06 06:41:41,Solicitada evidência de erro
+934,271,5,2025-09-07 18:41:41,Solicitada evidência de erro
+935,271,5,2025-09-09 03:41:41,Chamado escalado para N2
+936,272,3,2025-07-12 17:41:41,Chamado escalado para N2
+937,272,3,2025-07-14 04:41:41,Chamado escalado para N2
+938,272,3,2025-07-16 01:41:41,Atualização aplicada e validada
+939,273,8,2025-07-29 06:41:41,Atualização aplicada e validada
+940,273,8,2025-07-29 22:41:41,Ajuste de configuração realizado
+941,273,8,2025-07-31 04:41:41,Atualização aplicada e validada
+942,273,8,2025-08-01 18:41:41,Usuário reportou erro de acesso
+943,274,9,2025-07-04 23:41:41,Chamado escalado para N2
+944,274,9,2025-07-05 04:41:41,Problema reproduzido em ambiente de teste
+945,274,9,2025-07-06 21:41:41,Aguardando retorno do usuário
+946,274,9,2025-07-08 17:41:41,Aguardando retorno do usuário
+947,275,1,2025-07-31 18:41:41,Ajuste de configuração realizado
+948,275,1,2025-08-02 04:41:41,Usuário reportou erro de acesso
+949,275,1,2025-08-04 01:41:41,Chamado escalado para N2
+950,276,4,2025-08-09 09:41:41,Solicitada evidência de erro
+951,276,4,2025-08-10 11:41:41,Ajuste de configuração realizado
+952,277,9,2025-06-28 02:41:41,Reinicialização de serviço aplicada
+953,278,7,2025-05-17 04:41:41,Ajuste de configuração realizado
+954,278,7,2025-05-17 18:41:41,Chamado escalado para N2
+955,278,7,2025-05-18 06:41:41,Aguardando retorno do usuário
+956,278,7,2025-05-19 14:41:41,Aguardando retorno do usuário
+957,279,1,2025-03-31 14:41:41,Aguardando retorno do usuário
+958,279,1,2025-04-01 07:41:41,Aguardando retorno do usuário
+959,280,7,2025-06-16 02:41:41,Aguardando retorno do usuário
+960,280,7,2025-06-17 18:41:41,Ajuste de configuração realizado
+961,281,3,2025-08-26 19:41:41,Solicitada evidência de erro
+962,281,3,2025-08-27 01:41:41,Atualização aplicada e validada
+963,282,1,2025-03-17 12:41:41,Usuário reportou erro de acesso
+964,282,1,2025-03-18 19:41:41,Ajuste de configuração realizado
+965,282,1,2025-03-20 11:41:41,Ajuste de configuração realizado
+966,282,1,2025-03-21 19:41:41,Chamado escalado para N2
+967,282,1,2025-03-23 03:41:41,Reinicialização de serviço aplicada
+968,283,4,2025-07-08 06:41:41,Problema reproduzido em ambiente de teste
+969,283,4,2025-07-08 21:41:41,Reinicialização de serviço aplicada
+970,283,4,2025-07-09 01:41:41,Problema reproduzido em ambiente de teste
+971,283,4,2025-07-10 08:41:41,Usuário reportou erro de acesso
+972,283,4,2025-07-11 17:41:41,Ajuste de configuração realizado
+973,284,1,2025-08-30 09:41:41,Reinicialização de serviço aplicada
+974,284,1,2025-08-31 15:41:41,Solicitada evidência de erro
+975,284,1,2025-09-02 12:41:41,Atualização aplicada e validada
+976,284,1,2025-09-03 09:41:41,Usuário reportou erro de acesso
+977,285,2,2025-04-08 12:41:41,Aguardando retorno do usuário
+978,286,1,2025-06-24 04:41:41,Solicitada evidência de erro
+979,286,1,2025-06-25 01:41:41,Ajuste de configuração realizado
+980,286,1,2025-06-26 17:41:41,Chamado escalado para N2
+981,286,1,2025-06-27 05:41:41,Chamado escalado para N2
+982,287,3,2025-07-19 05:41:41,Atualização aplicada e validada
+983,287,3,2025-07-20 21:41:41,Ajuste de configuração realizado
+984,288,6,2025-05-11 23:41:41,Atualização aplicada e validada
+985,288,6,2025-05-13 03:41:41,Aguardando retorno do usuário
+986,288,6,2025-05-14 06:41:41,Ajuste de configuração realizado
+987,289,5,2025-03-28 17:41:41,Chamado escalado para N2
+988,289,5,2025-03-29 22:41:41,Reinicialização de serviço aplicada
+989,289,5,2025-03-31 11:41:41,Reinicialização de serviço aplicada
+990,290,9,2025-07-18 03:41:41,Aguardando retorno do usuário
+991,290,9,2025-07-18 10:41:41,Chamado escalado para N2
+992,290,9,2025-07-19 02:41:41,Problema reproduzido em ambiente de teste
+993,290,9,2025-07-20 03:41:41,Aguardando retorno do usuário
+994,290,9,2025-07-20 13:41:41,Reinicialização de serviço aplicada
+995,291,6,2025-09-06 14:41:41,Reinicialização de serviço aplicada
+996,291,6,2025-09-07 17:41:41,Atualização aplicada e validada
+997,291,6,2025-09-08 02:41:41,Ajuste de configuração realizado
+998,291,6,2025-09-09 10:41:41,Chamado escalado para N2
+999,292,8,2025-05-13 22:41:41,Usuário reportou erro de acesso
+1000,292,8,2025-05-15 00:41:41,Solicitada evidência de erro
+1001,292,8,2025-05-16 21:41:41,Reinicialização de serviço aplicada
+1002,293,9,2025-06-26 03:41:41,Chamado escalado para N2
+1003,294,4,2025-06-06 10:41:41,Solicitada evidência de erro
+1004,294,4,2025-06-07 15:41:41,Ajuste de configuração realizado
+1005,294,4,2025-06-08 08:41:41,Ajuste de configuração realizado
+1006,294,4,2025-06-09 08:41:41,Chamado escalado para N2
+1007,295,9,2025-04-29 09:41:41,Problema reproduzido em ambiente de teste
+1008,295,9,2025-04-29 17:41:41,Ajuste de configuração realizado
+1009,295,9,2025-05-01 13:41:41,Aguardando retorno do usuário
+1010,296,4,2025-08-11 06:41:41,Reinicialização de serviço aplicada
+1011,296,4,2025-08-12 01:41:41,Ajuste de configuração realizado
+1012,296,4,2025-08-12 22:41:41,Atualização aplicada e validada
+1013,296,4,2025-08-14 22:41:41,Atualização aplicada e validada
+1014,296,4,2025-08-15 04:41:41,Problema reproduzido em ambiente de teste
+1015,297,5,2025-03-16 05:41:41,Atualização aplicada e validada
+1016,297,5,2025-03-17 22:41:41,Reinicialização de serviço aplicada
+1017,297,5,2025-03-18 09:41:41,Ajuste de configuração realizado
+1018,297,5,2025-03-19 12:41:41,Problema reproduzido em ambiente de teste
+1019,297,5,2025-03-19 17:41:41,Solicitada evidência de erro
+1020,298,10,2025-09-09 08:41:41,Aguardando retorno do usuário
+1021,298,10,2025-09-10 05:41:41,Ajuste de configuração realizado
+1022,299,7,2025-07-10 10:41:41,Chamado escalado para N2
+1023,299,7,2025-07-12 01:41:41,Problema reproduzido em ambiente de teste
+1024,299,7,2025-07-12 19:41:41,Atualização aplicada e validada
+1025,299,7,2025-07-13 19:41:41,Atualização aplicada e validada
+1026,299,7,2025-07-14 22:41:41,Reinicialização de serviço aplicada
+1027,299,7,2025-07-15 10:41:41,Usuário reportou erro de acesso
+1028,300,8,2025-07-11 07:41:41,Aguardando retorno do usuário
+1029,300,8,2025-07-13 02:41:41,Chamado escalado para N2
+1030,301,6,2025-06-02 10:41:41,Solicitada evidência de erro
+1031,301,6,2025-06-03 00:41:41,Reinicialização de serviço aplicada
+1032,301,6,2025-06-04 02:41:41,Solicitada evidência de erro
+1033,301,6,2025-06-04 09:41:41,Solicitada evidência de erro
+1034,301,6,2025-06-05 16:41:41,Usuário reportou erro de acesso
+1035,301,6,2025-06-05 18:41:41,Problema reproduzido em ambiente de teste
+1036,302,9,2025-08-08 22:41:41,Solicitada evidência de erro
+1037,302,9,2025-08-09 15:41:41,Reinicialização de serviço aplicada
+1038,302,9,2025-08-09 21:41:41,Problema reproduzido em ambiente de teste
+1039,302,9,2025-08-10 17:41:41,Aguardando retorno do usuário
+1040,302,9,2025-08-11 09:41:41,Chamado escalado para N2
+1041,303,4,2025-06-19 09:41:41,Reinicialização de serviço aplicada
+1042,303,4,2025-06-19 18:41:41,Reinicialização de serviço aplicada
+1043,303,4,2025-06-19 20:41:41,Usuário reportou erro de acesso
+1044,303,4,2025-06-21 15:41:41,Ajuste de configuração realizado
+1045,304,5,2025-07-17 00:41:41,Atualização aplicada e validada
+1046,304,5,2025-07-18 11:41:41,Chamado escalado para N2
+1047,304,5,2025-07-19 23:41:41,Atualização aplicada e validada
+1048,305,3,2025-04-18 12:41:41,Reinicialização de serviço aplicada
+1049,305,3,2025-04-20 02:41:41,Atualização aplicada e validada
+1050,306,9,2025-03-22 08:41:41,Problema reproduzido em ambiente de teste
+1051,306,9,2025-03-23 18:41:41,Chamado escalado para N2
+1052,306,9,2025-03-24 17:41:41,Atualização aplicada e validada
+1053,306,9,2025-03-26 04:41:41,Aguardando retorno do usuário
+1054,306,9,2025-03-26 10:41:41,Atualização aplicada e validada
+1055,306,9,2025-03-27 06:41:41,Ajuste de configuração realizado
+1056,307,4,2025-03-30 02:41:41,Reinicialização de serviço aplicada
+1057,307,4,2025-03-30 22:41:41,Usuário reportou erro de acesso
+1058,307,4,2025-03-30 23:41:41,Reinicialização de serviço aplicada
+1059,307,4,2025-03-31 22:41:41,Chamado escalado para N2
+1060,308,8,2025-08-29 01:41:41,Usuário reportou erro de acesso
+1061,308,8,2025-08-30 22:41:41,Atualização aplicada e validada
+1062,308,8,2025-09-01 05:41:41,Chamado escalado para N2
+1063,308,8,2025-09-01 06:41:41,Problema reproduzido em ambiente de teste
+1064,309,5,2025-07-29 02:41:41,Aguardando retorno do usuário
+1065,309,5,2025-07-29 03:41:41,Ajuste de configuração realizado
+1066,309,5,2025-07-29 16:41:41,Problema reproduzido em ambiente de teste
+1067,310,2,2025-04-06 19:41:41,Problema reproduzido em ambiente de teste
+1068,310,2,2025-04-07 11:41:41,Reinicialização de serviço aplicada
+1069,310,2,2025-04-09 09:41:41,Problema reproduzido em ambiente de teste
+1070,310,2,2025-04-10 10:41:41,Aguardando retorno do usuário
+1071,310,2,2025-04-11 03:41:41,Solicitada evidência de erro
+1072,311,6,2025-05-21 06:41:41,Aguardando retorno do usuário
+1073,311,6,2025-05-22 16:41:41,Chamado escalado para N2
+1074,311,6,2025-05-23 11:41:41,Chamado escalado para N2
+1075,311,6,2025-05-24 14:41:41,Aguardando retorno do usuário
+1076,312,5,2025-09-03 20:41:41,Reinicialização de serviço aplicada
+1077,313,7,2025-06-16 23:41:41,Atualização aplicada e validada
+1078,313,7,2025-06-18 15:41:41,Atualização aplicada e validada
+1079,313,7,2025-06-19 09:41:41,Atualização aplicada e validada
+1080,314,7,2025-08-25 09:41:41,Usuário reportou erro de acesso
+1081,314,7,2025-08-25 19:41:41,Usuário reportou erro de acesso
+1082,315,4,2025-09-05 18:41:41,Reinicialização de serviço aplicada
+1083,315,4,2025-09-06 01:41:41,Chamado escalado para N2
+1084,315,4,2025-09-06 19:41:41,Reinicialização de serviço aplicada
+1085,315,4,2025-09-08 17:41:41,Atualização aplicada e validada
+1086,315,4,2025-09-10 16:41:41,Usuário reportou erro de acesso
+1087,316,9,2025-08-03 23:41:41,Reinicialização de serviço aplicada
+1088,316,9,2025-08-04 00:41:41,Atualização aplicada e validada
+1089,317,7,2025-04-01 09:41:41,Problema reproduzido em ambiente de teste
+1090,317,7,2025-04-02 05:41:41,Atualização aplicada e validada
+1091,318,9,2025-06-05 19:41:41,Usuário reportou erro de acesso
+1092,318,9,2025-06-06 17:41:41,Solicitada evidência de erro
+1093,318,9,2025-06-07 03:41:41,Usuário reportou erro de acesso
+1094,319,9,2025-06-09 09:41:41,Solicitada evidência de erro
+1095,319,9,2025-06-10 20:41:41,Atualização aplicada e validada
+1096,319,9,2025-06-11 08:41:41,Aguardando retorno do usuário
+1097,320,10,2025-08-17 17:41:41,Usuário reportou erro de acesso
+1098,320,10,2025-08-18 01:41:41,Aguardando retorno do usuário
+1099,320,10,2025-08-19 02:41:41,Atualização aplicada e validada
+1100,321,4,2025-06-13 15:41:41,Usuário reportou erro de acesso
+1101,321,4,2025-06-14 04:41:41,Atualização aplicada e validada
+1102,322,7,2025-04-02 23:41:41,Aguardando retorno do usuário
+1103,322,7,2025-04-04 06:41:41,Problema reproduzido em ambiente de teste
+1104,322,7,2025-04-06 02:41:41,Chamado escalado para N2
+1105,322,7,2025-04-06 23:41:41,Reinicialização de serviço aplicada
+1106,322,7,2025-04-08 16:41:41,Usuário reportou erro de acesso
+1107,322,7,2025-04-10 16:41:41,Solicitada evidência de erro
+1108,323,5,2025-04-21 20:41:41,Chamado escalado para N2
+1109,323,5,2025-04-22 09:41:41,Ajuste de configuração realizado
+1110,323,5,2025-04-22 13:41:41,Aguardando retorno do usuário
+1111,324,2,2025-04-04 23:41:41,Problema reproduzido em ambiente de teste
+1112,325,2,2025-04-14 09:41:41,Reinicialização de serviço aplicada
+1113,325,2,2025-04-15 03:41:41,Solicitada evidência de erro
+1114,325,2,2025-04-16 05:41:41,Aguardando retorno do usuário
+1115,326,7,2025-04-07 10:41:41,Atualização aplicada e validada
+1116,327,7,2025-03-17 02:41:41,Reinicialização de serviço aplicada
+1117,327,7,2025-03-18 02:41:41,Solicitada evidência de erro
+1118,327,7,2025-03-18 18:41:41,Reinicialização de serviço aplicada
+1119,327,7,2025-03-20 02:41:41,Solicitada evidência de erro
+1120,327,7,2025-03-21 22:41:41,Ajuste de configuração realizado
+1121,327,7,2025-03-23 15:41:41,Usuário reportou erro de acesso
+1122,328,10,2025-07-24 08:41:41,Reinicialização de serviço aplicada
+1123,329,5,2025-07-17 20:41:41,Solicitada evidência de erro
+1124,329,5,2025-07-18 05:41:41,Atualização aplicada e validada
+1125,329,5,2025-07-18 20:41:41,Ajuste de configuração realizado
+1126,329,5,2025-07-20 08:41:41,Ajuste de configuração realizado
+1127,329,5,2025-07-21 13:41:41,Aguardando retorno do usuário
+1128,329,5,2025-07-21 15:41:41,Problema reproduzido em ambiente de teste
+1129,330,8,2025-04-02 11:41:41,Reinicialização de serviço aplicada
+1130,330,8,2025-04-03 04:41:41,Usuário reportou erro de acesso
+1131,330,8,2025-04-04 12:41:41,Atualização aplicada e validada
+1132,331,10,2025-08-17 05:41:41,Atualização aplicada e validada
+1133,331,10,2025-08-17 18:41:41,Reinicialização de serviço aplicada
+1134,331,10,2025-08-19 05:41:41,Ajuste de configuração realizado
+1135,331,10,2025-08-20 02:41:41,Atualização aplicada e validada
+1136,331,10,2025-08-20 20:41:41,Reinicialização de serviço aplicada
+1137,332,6,2025-08-18 23:41:41,Reinicialização de serviço aplicada
+1138,333,10,2025-04-16 06:41:41,Chamado escalado para N2
+1139,333,10,2025-04-17 17:41:41,Ajuste de configuração realizado
+1140,333,10,2025-04-18 23:41:41,Usuário reportou erro de acesso
+1141,333,10,2025-04-20 16:41:41,Problema reproduzido em ambiente de teste
+1142,334,5,2025-09-06 05:41:41,Usuário reportou erro de acesso
+1143,334,5,2025-09-07 21:41:41,Ajuste de configuração realizado
+1144,334,5,2025-09-09 13:41:41,Aguardando retorno do usuário
+1145,334,5,2025-09-10 10:41:41,Solicitada evidência de erro
+1146,334,5,2025-09-12 05:41:41,Problema reproduzido em ambiente de teste
+1147,334,5,2025-09-12 18:41:41,Atualização aplicada e validada
+1148,335,6,2025-04-11 02:41:41,Chamado escalado para N2
+1149,335,6,2025-04-11 23:41:41,Problema reproduzido em ambiente de teste
+1150,335,6,2025-04-13 17:41:41,Ajuste de configuração realizado
+1151,335,6,2025-04-14 01:41:41,Solicitada evidência de erro
+1152,335,6,2025-04-15 11:41:41,Solicitada evidência de erro
+1153,336,4,2025-07-02 20:41:41,Reinicialização de serviço aplicada
+1154,337,8,2025-04-17 06:41:41,Solicitada evidência de erro
+1155,338,7,2025-03-31 03:41:41,Solicitada evidência de erro
+1156,338,7,2025-03-31 06:41:41,Problema reproduzido em ambiente de teste
+1157,338,7,2025-04-02 01:41:41,Atualização aplicada e validada
+1158,338,7,2025-04-03 11:41:41,Chamado escalado para N2
+1159,339,9,2025-09-06 13:41:41,Aguardando retorno do usuário
+1160,340,10,2025-08-24 06:41:41,Solicitada evidência de erro
+1161,340,10,2025-08-24 07:41:41,Aguardando retorno do usuário
+1162,340,10,2025-08-26 01:41:41,Atualização aplicada e validada
+1163,340,10,2025-08-26 07:41:41,Atualização aplicada e validada
+1164,340,10,2025-08-28 00:41:41,Usuário reportou erro de acesso
+1165,341,3,2025-08-26 04:41:41,Problema reproduzido em ambiente de teste
+1166,341,3,2025-08-27 04:41:41,Usuário reportou erro de acesso
+1167,341,3,2025-08-28 20:41:41,Chamado escalado para N2
+1168,342,7,2025-04-08 10:41:41,Solicitada evidência de erro
+1169,342,7,2025-04-09 06:41:41,Solicitada evidência de erro
+1170,342,7,2025-04-09 20:41:41,Solicitada evidência de erro
+1171,342,7,2025-04-10 03:41:41,Aguardando retorno do usuário
+1172,342,7,2025-04-11 14:41:41,Problema reproduzido em ambiente de teste
+1173,343,9,2025-08-08 05:41:41,Aguardando retorno do usuário
+1174,343,9,2025-08-09 18:41:41,Reinicialização de serviço aplicada
+1175,344,9,2025-04-21 12:41:41,Problema reproduzido em ambiente de teste
+1176,344,9,2025-04-23 12:41:41,Solicitada evidência de erro
+1177,344,9,2025-04-25 05:41:41,Ajuste de configuração realizado
+1178,344,9,2025-04-27 01:41:41,Atualização aplicada e validada
+1179,344,9,2025-04-28 22:41:41,Problema reproduzido em ambiente de teste
+1180,345,2,2025-04-10 20:41:41,Reinicialização de serviço aplicada
+1181,346,9,2025-07-14 14:41:41,Ajuste de configuração realizado
+1182,346,9,2025-07-16 09:41:41,Reinicialização de serviço aplicada
+1183,346,9,2025-07-17 20:41:41,Atualização aplicada e validada
+1184,346,9,2025-07-18 19:41:41,Ajuste de configuração realizado
+1185,346,9,2025-07-20 07:41:41,Ajuste de configuração realizado
+1186,347,6,2025-03-30 14:41:41,Problema reproduzido em ambiente de teste
+1187,347,6,2025-04-01 13:41:41,Ajuste de configuração realizado
+1188,347,6,2025-04-03 04:41:41,Aguardando retorno do usuário
+1189,348,4,2025-07-23 20:41:41,Aguardando retorno do usuário
+1190,348,4,2025-07-24 21:41:41,Chamado escalado para N2
+1191,348,4,2025-07-25 21:41:41,Atualização aplicada e validada
+1192,348,4,2025-07-27 02:41:41,Problema reproduzido em ambiente de teste
+1193,348,4,2025-07-27 03:41:41,Usuário reportou erro de acesso
+1194,349,4,2025-06-25 08:41:41,Usuário reportou erro de acesso
+1195,349,4,2025-06-26 18:41:41,Reinicialização de serviço aplicada
+1196,349,4,2025-06-27 14:41:41,Usuário reportou erro de acesso
+1197,350,4,2025-07-06 07:41:41,Aguardando retorno do usuário
+1198,350,4,2025-07-07 04:41:41,Usuário reportou erro de acesso
+1199,350,4,2025-07-09 01:41:41,Chamado escalado para N2
